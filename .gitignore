@@ -1,0 +1,15 @@
+# Obsidian workspace/cache (keep config, ignore per-machine UI state)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# Per-box working notes & loot — keep these OUT of the methodology repo.
+# (Store live engagement notes/loot elsewhere; never commit exam material — NDA.)
+boxes/
+loot/
+*.local.md
+
+# OS cruft
+.DS_Store
+Thumbs.db
