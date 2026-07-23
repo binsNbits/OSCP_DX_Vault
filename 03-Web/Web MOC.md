@@ -5,7 +5,7 @@ tags: [web, methodology]
 
 > On modern HTB/OSCP boxes the foothold is on the web more often than anywhere else. This is the attack-surface
 > map for anything speaking HTTP.
-> Related: [[Enumeration MOC]] · [[Service Enumeration Methodology]] · [[00-Home]]
+> Related: [[80-443 - HTTP and HTTPS]] · [[Enumeration MOC]] · [[Service Enumeration Methodology]] · [[00-Home]]
 
 ## The web enumeration order (work top to bottom)
 

@@ -7,6 +7,10 @@ tags: [methodology, oscp-tip]
 > work to a stray Ctrl-C and can't run `sudo`, `ssh`, `vi`, or use tab-completion.
 > Related: [[Reverse and Bind Shells]] · [[Foothold MOC]] · [[Linux PrivEsc MOC]]
 
+> Bind shells stabilise identically to reverse shells — the direction the connection was opened makes no
+> difference once you have the session. The socat-PTY **bind** payload in [[Reverse and Bind Shells]] lands a full
+> TTY directly and skips all of this.
+
 ## Why a raw shell is bad
 A caught `nc` shell has no controlling terminal (TTY). Consequences: **Ctrl-C kills your whole shell** (not the
 running program), no tab-completion, no command history, no job control, and interactive programs that require a

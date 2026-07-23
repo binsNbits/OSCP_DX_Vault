@@ -4,7 +4,7 @@ tags: [service]
 # 22 - SSH
 
 > Rarely the *entry* (you need creds/keys first), but the destination of every credential you find.
-> Related: [[Service Enumeration Methodology]] · [[Password Attacks MOC]] · [[Shell Upgrade and TTY]]
+> Related: [[Service Enumeration Methodology]] · [[Password Attacks MOC]] · [[Shell Upgrade and TTY]] · [[23 - Telnet]]
 
 ## What it is
 Encrypted remote shell + file transfer (scp/sftp). Modern SSH is hardened; you almost never break *in* via an

@@ -45,9 +45,14 @@ The cheapest possible win. One command per service:
 | RPC | `rpcclient -U "" -N $IP` → [[135-139-445 - SMB]] |
 | SNMP | `snmpwalk -v2c -c public $IP` → [[161 - SNMP]] |
 | Redis | `redis-cli -h $IP` → [[6379 - Redis]] |
-| MongoDB | `mongo $IP` (no auth by default) |
+| MongoDB | `mongosh mongodb://$IP` (no auth by default) → [[27017 - MongoDB]] |
 | SMTP | `VRFY`/`EXPN` user enum → [[25 - SMTP]] |
-| rsync | `rsync --list-only rsync://$IP/` |
+| rsync | `rsync --list-only rsync://$IP/` → [[873 - rsync]] |
+| Memcached | `nc $IP 11211` → `stats` → [[11211 - Memcached]] |
+| Finger | `finger @$IP` (user enum) → [[79 - Finger]] |
+| Docker API | `curl http://$IP:2375/version` → [[2375 - Docker API]] |
+| R-services | `rlogin -l root $IP` (host trust) → [[512-513-514 - R-services]] |
+| Printer (9100) | `nc $IP 9100` → `@PJL INFO ID` / PRET `ls` → [[9100-515-631 - Printers]] |
 
 ## Default-credential reflex
 

@@ -5,7 +5,7 @@ tags: [ad]
 
 > The crown jewels of AD offense: extract crackable hashes (AS-REP, Kerberoast) and forge tickets. These are
 > almost always part of the exam AD chain.
-> Related: [[AD MOC]] · [[AD Enumeration]] · [[Password Attacks MOC]] · [[Credential Access and Movement]]
+> Related: [[AD MOC]] · [[AD Enumeration]] · [[88 - Kerberos]] · [[Password Attacks MOC]] · [[Credential Access and Movement]]
 
 ## 30-second Kerberos primer (so the attacks make sense)
 1. Client proves identity to the DC (**AS-REQ**, encrypting a timestamp with its password hash) → gets a

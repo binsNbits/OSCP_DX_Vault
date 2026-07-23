@@ -5,7 +5,7 @@ tags: [ad, methodology]
 
 > The 40-point exam set. AD is a *network* game: compromise one account, use it to enumerate the domain, find a
 > path to Domain Admin, and move host to host. Learn this until it's routine.
-> Related: [[135-139-445 - SMB]] · [[389 - LDAP]] · [[Password Attacks MOC]] · [[Pivoting MOC]]
+> Related: [[135-139-445 - SMB]] · [[389 - LDAP]] · [[88 - Kerberos]] · [[Password Attacks MOC]] · [[Pivoting MOC]]
 
 ## The AD attack lifecycle
 ```

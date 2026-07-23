@@ -65,20 +65,38 @@ Open the note for each open port and work its checklist. Quick index:
 |---|---|---|
 | 21 | FTP | [[21 - FTP]] |
 | 22 | SSH | [[22 - SSH]] |
+| 23 | Telnet | [[23 - Telnet]] |
 | 25/465/587 | SMTP | [[25 - SMTP]] |
 | 53 | DNS | [[53 - DNS]] |
-| 80/443/8080/8443 | HTTP(S) | [[Web MOC]] |
+| 69 (UDP) | TFTP | [[69 - TFTP]] |
+| 79 | Finger | [[79 - Finger]] |
+| 80/443/8080/8443 | HTTP(S) | [[80-443 - HTTP and HTTPS]] → [[Web MOC]] |
+| 88 | Kerberos (DC!) | [[88 - Kerberos]] |
 | 110/143/993/995 | POP3/IMAP | [[110-143 - POP3 and IMAP]] |
 | 111/2049 | RPCbind/NFS | [[111 - RPCbind and NFS]] |
 | 135/139/445 | SMB/RPC | [[135-139-445 - SMB]] |
 | 161 (UDP) | SNMP | [[161 - SNMP]] |
 | 389/636/3268 | LDAP | [[389 - LDAP]] |
+| 512/513/514 | R-services | [[512-513-514 - R-services]] |
+| 515/631/9100 | Printers (LPD/IPP/raw) | [[9100-515-631 - Printers]] |
+| 623 (UDP) | IPMI/BMC | [[623 - IPMI]] |
+| 873 | rsync | [[873 - rsync]] |
+| 1099 | Java RMI | [[1099 - Java RMI]] |
+| 1515 | Wazuh/OSSEC enrollment | [[1515 - Wazuh]] |
 | 1433 | MSSQL | [[1433 - MSSQL]] |
+| 1521 | Oracle TNS | [[1521 - Oracle TNS]] |
+| 2375/2376 | Docker API | [[2375 - Docker API]] |
 | 3306 | MySQL | [[3306 - MySQL]] |
 | 3389 | RDP | [[3389 - RDP]] |
 | 5432 | PostgreSQL | [[5432 - PostgreSQL]] |
+| 5900 | VNC | [[5900 - VNC]] |
 | 5985/5986 | WinRM | [[5985 - WinRM]] |
 | 6379 | Redis | [[6379 - Redis]] |
+| 6667/6697 | IRC | [[6667 - IRC]] |
+| 8009 | AJP (Tomcat) | [[8009 - AJP]] |
+| 9200/9300 | Elasticsearch | [[9200 - Elasticsearch]] |
+| 11211 | Memcached | [[11211 - Memcached]] |
+| 27017 | MongoDB | [[27017 - MongoDB]] |
 
 ## Step 4 — Build the findings table & rank
 
@@ -92,9 +110,12 @@ Boxes love moving services to odd ports to punish people who assume. Always trus
 - 2222 → alt SSH
 - 3000 → Node apps / Grafana / Gitea
 - 5000 → Flask / Docker registry
-- 9200/9300 → Elasticsearch
-- 27017 → MongoDB
+- 9200/9300 → Elasticsearch → [[9200 - Elasticsearch]]
+- 27017 → MongoDB → [[27017 - MongoDB]]
+- 11211 → Memcached → [[11211 - Memcached]]
 - 50000 → SAP / Jenkins-ish
-- 8009 → AJP (Tomcat — Ghostcat CVE-2020-1938)
+- 8009 → AJP (Tomcat — Ghostcat CVE-2020-1938) → [[8009 - AJP]]
+- 1515 → Wazuh/OSSEC agent enrollment (→ API RCE on 55000) → [[1515 - Wazuh]]
+- 9100/515/631 → printers (PRET, pass-back, CUPS RCE) → [[9100-515-631 - Printers]]
 
 If `-sV` can't ID a port, **netcat to it and read the banner**: `nc -nv $IP <port>`.

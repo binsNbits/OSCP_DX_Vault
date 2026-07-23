@@ -5,7 +5,7 @@ tags: [service, ad]
 
 > Lightweight Directory Access Protocol — the database behind Active Directory. Often queryable anonymously,
 > dumping users, groups, and sometimes passwords in description fields.
-> Related: [[135-139-445 - SMB]] · [[AD MOC]] · [[Password Attacks MOC]]
+> Related: [[135-139-445 - SMB]] · [[88 - Kerberos]] · [[AD MOC]] · [[Password Attacks MOC]]
 
 ## What it is
 A hierarchical directory. In AD, LDAP *is* the domain database: every user, group, computer, and their

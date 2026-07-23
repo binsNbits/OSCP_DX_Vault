@@ -24,7 +24,8 @@ tags: [methodology]
 
 ## The two universal outputs of enumeration
 Everything you find reduces to one of these — know what to do with each:
-- **Code execution** (RCE, webshell, injection) → catch a reverse shell, then stabilise & privesc.
+- **Code execution** (RCE, webshell, injection) → catch a reverse shell (or a **bind** shell if the target's
+  outbound is firewalled), then stabilise & privesc. → [[Reverse and Bind Shells]]
 - **Credentials** (plaintext/hash/key) → log into a service, then reuse them everywhere. → [[Password Attacks MOC]]
 
 ## First 60 seconds after landing a shell

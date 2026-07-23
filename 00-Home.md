@@ -38,9 +38,13 @@ there is a network ([[Pivoting MOC]], [[AD MOC]]).
 - [[Enumeration MOC]] — start of every box
 - [[Nmap Deep Dive]] — the one tool you must know cold
 - [[Service Enumeration Methodology]] — the per-port decision tree
-- **Per-port notes:** [[21 - FTP]] · [[22 - SSH]] · [[25 - SMTP]] · [[53 - DNS]] · [[110-143 - POP3 and IMAP]]
-  · [[111 - RPCbind and NFS]] · [[135-139-445 - SMB]] · [[161 - SNMP]] · [[389 - LDAP]] · [[1433 - MSSQL]]
-  · [[3306 - MySQL]] · [[3389 - RDP]] · [[5432 - PostgreSQL]] · [[5985 - WinRM]] · [[6379 - Redis]]
+- **Per-port notes:** [[21 - FTP]] · [[22 - SSH]] · [[23 - Telnet]] · [[25 - SMTP]] · [[53 - DNS]] · [[69 - TFTP]]
+  · [[79 - Finger]] · [[80-443 - HTTP and HTTPS]] · [[88 - Kerberos]] · [[110-143 - POP3 and IMAP]]
+  · [[111 - RPCbind and NFS]] · [[135-139-445 - SMB]] · [[161 - SNMP]] · [[389 - LDAP]] · [[512-513-514 - R-services]]
+  · [[623 - IPMI]] · [[873 - rsync]] · [[1099 - Java RMI]] · [[1433 - MSSQL]] · [[1521 - Oracle TNS]]
+  · [[2375 - Docker API]] · [[3306 - MySQL]] · [[3389 - RDP]] · [[5432 - PostgreSQL]] · [[5900 - VNC]]
+  · [[5985 - WinRM]] · [[6379 - Redis]] · [[6667 - IRC]] · [[8009 - AJP]] · [[9200 - Elasticsearch]]
+  · [[11211 - Memcached]] · [[27017 - MongoDB]]
 
 ## 3. Web (usually where the foothold is)
 
